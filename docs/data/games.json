@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T12:26+09:00",
+ "updated_at": "2026-11-29T22:57+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -404,8 +404,11 @@
     "생활체육TV",
     "COUPANGPLAY"
    ],
-   "status": "예정",
-   "score": null,
+   "status": "종료",
+   "score": [
+    2,
+    2
+   ],
    "info_url": "https://www.kleague.com/match.do?year=2026&leagueId=2&gameId=271&meetSeq=2",
    "ticket": null
   },
