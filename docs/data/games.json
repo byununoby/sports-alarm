@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T22:57+09:00",
+ "updated_at": "2026-11-30T07:59+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -52,36 +52,6 @@
   }
  ],
  "games": [
-  {
-   "id": "kbl-S49G01N71",
-   "sport": "basketball",
-   "league": "KBL",
-   "competition": "KBL 2026-2027 정규시즌",
-   "round": null,
-   "date": "2026-11-15",
-   "time": "16:30",
-   "home": {
-    "name": "창원 LG",
-    "code": "50",
-    "team_id": null
-   },
-   "away": {
-    "name": "수원 KT",
-    "code": "06",
-    "team_id": "kt_sonicboom"
-   },
-   "venue": "창원체육관",
-   "broadcast": [
-    "IB SPORTS"
-   ],
-   "status": "종료",
-   "score": [
-    83,
-    81
-   ],
-   "info_url": "https://www.kbl.or.kr",
-   "ticket": null
-  },
   {
    "id": "kbl-S49G01N73",
    "sport": "basketball",
