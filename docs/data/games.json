@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T12:53+09:00",
+ "updated_at": "2026-12-01T01:34+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -52,40 +52,6 @@
   }
  ],
  "games": [
-  {
-   "id": "kbl-S49G01N73",
-   "sport": "basketball",
-   "league": "KBL",
-   "competition": "KBL 2026-2027 정규시즌",
-   "round": null,
-   "date": "2026-11-16",
-   "time": "19:00",
-   "home": {
-    "name": "서울 SK",
-    "code": "55",
-    "team_id": "sk_knights"
-   },
-   "away": {
-    "name": "울산 현대모비스",
-    "code": "10",
-    "team_id": null
-   },
-   "venue": "잠실학생체육관",
-   "broadcast": [
-    "tvN SPORTS"
-   ],
-   "status": "종료",
-   "score": [
-    92,
-    76
-   ],
-   "info_url": "https://www.kbl.or.kr",
-   "ticket": {
-    "url": "https://www.kbl.or.kr",
-    "open_at": "2026-11-11T11:00:00+09:00",
-    "estimated": true
-   }
-  },
   {
    "id": "kbl-S49G01N74",
    "sport": "basketball",
