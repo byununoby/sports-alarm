@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T22:07+09:00",
+ "updated_at": "2026-12-04T06:56+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -52,74 +52,6 @@
   }
  ],
  "games": [
-  {
-   "id": "kbl-S49G01N76",
-   "sport": "basketball",
-   "league": "KBL",
-   "competition": "KBL 2026-2027 정규시즌",
-   "round": null,
-   "date": "2026-11-19",
-   "time": "19:00",
-   "home": {
-    "name": "안양 정관장",
-    "code": "70",
-    "team_id": "jungkwanjang"
-   },
-   "away": {
-    "name": "부산 KCC",
-    "code": "60",
-    "team_id": null
-   },
-   "venue": "안양 정관장 아레나",
-   "broadcast": [
-    "tvN SPORTS"
-   ],
-   "status": "종료",
-   "score": [
-    86,
-    82
-   ],
-   "info_url": "https://www.kbl.or.kr",
-   "ticket": {
-    "url": "https://www.kbl.or.kr",
-    "open_at": "2026-11-14T15:00:00+09:00",
-    "estimated": true
-   }
-  },
-  {
-   "id": "kbl-S49G01N77",
-   "sport": "basketball",
-   "league": "KBL",
-   "competition": "KBL 2026-2027 정규시즌",
-   "round": null,
-   "date": "2026-11-19",
-   "time": "19:00",
-   "home": {
-    "name": "수원 KT",
-    "code": "06",
-    "team_id": "kt_sonicboom"
-   },
-   "away": {
-    "name": "서울 SK",
-    "code": "55",
-    "team_id": "sk_knights"
-   },
-   "venue": "수원 KT 소닉붐 아레나",
-   "broadcast": [
-    "IB SPORTS"
-   ],
-   "status": "종료",
-   "score": [
-    85,
-    75
-   ],
-   "info_url": "https://www.kbl.or.kr",
-   "ticket": {
-    "url": "https://www.kbl.or.kr",
-    "open_at": "2026-11-14T15:00:00+09:00",
-    "estimated": true
-   }
-  },
   {
    "id": "kl-2026-1-1-211",
    "sport": "football",
