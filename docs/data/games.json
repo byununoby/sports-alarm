@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T12:40+09:00",
+ "updated_at": "2026-12-06T23:11+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -326,8 +326,11 @@
     "ENA SPORTS",
     "COUPANGPLAY"
    ],
-   "status": "예정",
-   "score": null,
+   "status": "종료",
+   "score": [
+    3,
+    1
+   ],
    "info_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=226&meetSeq=1",
    "ticket": {
     "url": "https://www.dhcfc.kr/ti/ti.php",
@@ -358,8 +361,11 @@
     "GOLF&PBA",
     "COUPANGPLAY"
    ],
-   "status": "예정",
-   "score": null,
+   "status": "종료",
+   "score": [
+    1,
+    1
+   ],
    "info_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=227&meetSeq=1",
    "ticket": null
   },
@@ -385,8 +391,11 @@
    "broadcast": [
     "tvN SPORTS"
    ],
-   "status": "예정",
-   "score": null,
+   "status": "종료",
+   "score": [
+    101,
+    102
+   ],
    "info_url": "https://www.kbl.or.kr",
    "ticket": {
     "url": "https://www.kbl.or.kr",
@@ -416,8 +425,11 @@
    "broadcast": [
     "IB SPORTS"
    ],
-   "status": "예정",
-   "score": null,
+   "status": "종료",
+   "score": [
+    82,
+    69
+   ],
    "info_url": "https://www.kbl.or.kr",
    "ticket": null
   },
