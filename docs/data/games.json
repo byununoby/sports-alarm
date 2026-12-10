@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T03:41+09:00",
+ "updated_at": "2026-12-10T19:59+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -1254,7 +1254,7 @@
    "competition": "KBL 2026-2027 정규시즌",
    "round": null,
    "date": "2026-12-31",
-   "time": "22:00",
+   "time": "21:30",
    "home": {
     "name": "안양 정관장",
     "code": "70",
