@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T06:43+09:00",
+ "updated_at": "2026-12-12T21:04+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -587,8 +587,11 @@
    "broadcast": [
     "IB SPORTS"
    ],
-   "status": "예정",
-   "score": null,
+   "status": "종료",
+   "score": [
+    81,
+    76
+   ],
    "info_url": "https://www.kbl.or.kr",
    "ticket": {
     "url": "https://www.kbl.or.kr",
@@ -615,11 +618,12 @@
     "team_id": null
    },
    "venue": "잠실학생체육관",
-   "broadcast": [
-    "tvN SPORTS"
+   "broadcast": [],
+   "status": "종료",
+   "score": [
+    73,
+    92
    ],
-   "status": "예정",
-   "score": null,
    "info_url": "https://www.kbl.or.kr",
    "ticket": {
     "url": "https://www.kbl.or.kr",
