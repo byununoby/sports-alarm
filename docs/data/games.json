@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:04+09:00",
+ "updated_at": "2026-12-13T05:25+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -52,42 +52,6 @@
   }
  ],
  "games": [
-  {
-   "id": "kl-2026-1-1-217",
-   "sport": "football",
-   "league": "K리그1",
-   "competition": "하나은행 K리그1 2026",
-   "round": 37,
-   "date": "2026-11-28",
-   "time": "14:00",
-   "home": {
-    "name": "서울",
-    "code": "K09",
-    "team_id": "fcseoul"
-   },
-   "away": {
-    "name": "대전",
-    "code": "K10",
-    "team_id": "daejeon"
-   },
-   "venue": "서울 월드컵 경기장",
-   "broadcast": [
-    "SBS",
-    "ENA SPORTS",
-    "COUPANGPLAY"
-   ],
-   "status": "종료",
-   "score": [
-    4,
-    1
-   ],
-   "info_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=217&meetSeq=1",
-   "ticket": {
-    "url": "https://m.fcseoul.com/fcapp/ticket/appViewTicket",
-    "open_at": "2026-11-23T18:00:00+09:00",
-    "estimated": true
-   }
-  },
   {
    "id": "kl-2026-2-2-271",
    "sport": "football",
