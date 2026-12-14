@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T19:24+09:00",
+ "updated_at": "2026-12-15T06:58+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -650,8 +650,11 @@
    "broadcast": [
     "tvN SPORTS"
    ],
-   "status": "진행 중",
-   "score": null,
+   "status": "종료",
+   "score": [
+    83,
+    69
+   ],
    "info_url": "https://www.kbl.or.kr",
    "ticket": null
   },
