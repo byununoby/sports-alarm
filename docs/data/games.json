@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T19:28+09:00",
+ "updated_at": "2026-12-20T00:41+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -52,66 +52,6 @@
   }
  ],
  "games": [
-  {
-   "id": "kbl-S49G01N82",
-   "sport": "basketball",
-   "league": "KBL",
-   "competition": "KBL 2026-2027 정규시즌",
-   "round": null,
-   "date": "2026-12-05",
-   "time": "14:00",
-   "home": {
-    "name": "고양 소노",
-    "code": "66",
-    "team_id": null
-   },
-   "away": {
-    "name": "안양 정관장",
-    "code": "70",
-    "team_id": "jungkwanjang"
-   },
-   "venue": "고양소노아레나",
-   "broadcast": [
-    "tvN SPORTS"
-   ],
-   "status": "종료",
-   "score": [
-    68,
-    91
-   ],
-   "info_url": "https://www.kbl.or.kr",
-   "ticket": null
-  },
-  {
-   "id": "kbl-S49G01N84",
-   "sport": "basketball",
-   "league": "KBL",
-   "competition": "KBL 2026-2027 정규시즌",
-   "round": null,
-   "date": "2026-12-05",
-   "time": "16:30",
-   "home": {
-    "name": "원주 DB",
-    "code": "16",
-    "team_id": null
-   },
-   "away": {
-    "name": "서울 SK",
-    "code": "55",
-    "team_id": "sk_knights"
-   },
-   "venue": "원주DB프로미아레나",
-   "broadcast": [
-    "tvN SPORTS"
-   ],
-   "status": "종료",
-   "score": [
-    65,
-    82
-   ],
-   "info_url": "https://www.kbl.or.kr",
-   "ticket": null
-  },
   {
    "id": "kl-2026-1-1-226",
    "sport": "football",
