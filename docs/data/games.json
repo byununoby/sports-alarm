@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T12:01+09:00",
+ "updated_at": "2026-12-23T20:59+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -897,7 +897,9 @@
     "team_id": "sk_knights"
    },
    "venue": "울산동천체육관",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -922,7 +924,9 @@
     "team_id": "kt_sonicboom"
    },
    "venue": "대구체육관",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -947,7 +951,9 @@
     "team_id": "sk_knights"
    },
    "venue": "대구체육관",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -972,7 +978,9 @@
     "team_id": "jungkwanjang"
    },
    "venue": "부산사직체육관",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -997,7 +1005,9 @@
     "team_id": "samsung_thunders"
    },
    "venue": "고양소노아레나",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1022,7 +1032,9 @@
     "team_id": "sk_knights"
    },
    "venue": "대구체육관",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1047,7 +1059,9 @@
     "team_id": null
    },
    "venue": "잠실학생체육관",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1076,7 +1090,9 @@
     "team_id": "sk_knights"
    },
    "venue": "수원 KT 소닉붐 아레나",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1105,7 +1121,9 @@
     "team_id": null
    },
    "venue": "잠실학생체육관",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1134,7 +1152,9 @@
     "team_id": null
    },
    "venue": "안양 정관장 아레나",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1163,7 +1183,9 @@
     "team_id": null
    },
    "venue": "잠실학생체육관",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1192,7 +1214,9 @@
     "team_id": null
    },
    "venue": "수원 KT 소닉붐 아레나",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1221,7 +1245,9 @@
     "team_id": "kt_sonicboom"
    },
    "venue": "고양소노아레나",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1246,7 +1272,9 @@
     "team_id": "sk_knights"
    },
    "venue": "안양 정관장 아레나",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1275,7 +1303,9 @@
     "team_id": "jungkwanjang"
    },
    "venue": "창원체육관",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1300,7 +1330,9 @@
     "team_id": null
    },
    "venue": "수원 KT 소닉붐 아레나",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1329,7 +1361,9 @@
     "team_id": null
    },
    "venue": "잠실학생체육관",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1358,7 +1392,9 @@
     "team_id": "samsung_thunders"
    },
    "venue": "부산사직체육관",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1383,7 +1419,9 @@
     "team_id": "kt_sonicboom"
    },
    "venue": "창원체육관",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1408,7 +1446,9 @@
     "team_id": null
    },
    "venue": "잠실학생체육관",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1437,7 +1477,9 @@
     "team_id": null
    },
    "venue": "안양 정관장 아레나",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1466,7 +1508,9 @@
     "team_id": null
    },
    "venue": "잠실학생체육관",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1495,7 +1539,9 @@
     "team_id": "jungkwanjang"
    },
    "venue": "고양소노아레나",
-   "broadcast": [],
+   "broadcast": [
+    "tvN SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1520,7 +1566,9 @@
     "team_id": null
    },
    "venue": "잠실학생체육관",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1549,7 +1597,9 @@
     "team_id": "jungkwanjang"
    },
    "venue": "수원 KT 소닉붐 아레나",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
@@ -1636,7 +1686,9 @@
     "team_id": "kt_sonicboom"
    },
    "venue": "원주DB프로미아레나",
-   "broadcast": [],
+   "broadcast": [
+    "IB SPORTS"
+   ],
    "status": "예정",
    "score": null,
    "info_url": "https://www.kbl.or.kr",
