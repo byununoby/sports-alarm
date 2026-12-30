@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T21:33+09:00",
+ "updated_at": "2026-12-31T07:40+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -52,36 +52,6 @@
   }
  ],
  "games": [
-  {
-   "id": "kbl-S49G01N101",
-   "sport": "basketball",
-   "league": "KBL",
-   "competition": "KBL 2026-2027 정규시즌",
-   "round": null,
-   "date": "2026-12-16",
-   "time": "19:00",
-   "home": {
-    "name": "부산 KCC",
-    "code": "60",
-    "team_id": null
-   },
-   "away": {
-    "name": "안양 정관장",
-    "code": "70",
-    "team_id": "jungkwanjang"
-   },
-   "venue": "부산사직체육관",
-   "broadcast": [
-    "tvN SPORTS"
-   ],
-   "status": "종료",
-   "score": [
-    90,
-    80
-   ],
-   "info_url": "https://www.kbl.or.kr",
-   "ticket": null
-  },
   {
    "id": "kbl-S49G01N103",
    "sport": "basketball",
