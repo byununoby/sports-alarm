@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:02+09:00",
+ "updated_at": "2027-01-02T20:57+09:00",
  "teams": [
   {
    "id": "suwon_bluewings",
@@ -632,8 +632,11 @@
    "broadcast": [
     "IB SPORTS"
    ],
-   "status": "예정",
-   "score": null,
+   "status": "종료",
+   "score": [
+    84,
+    82
+   ],
    "info_url": "https://www.kbl.or.kr",
    "ticket": null
   },
